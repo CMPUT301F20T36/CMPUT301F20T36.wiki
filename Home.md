@@ -11,7 +11,8 @@ Jiatian Zhang
 
 Maocheng Shi
 
-rwon
+Ru-Bin Won
+
 ## **General Project info**
 * [Project Problem Description](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Project-Problem-Description)
 
