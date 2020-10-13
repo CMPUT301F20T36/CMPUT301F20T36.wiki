@@ -13,7 +13,7 @@ Maocheng Shi
 
 rwon
 ## **General Project info**
-* Project Problem Description
+* [Project Problem Description](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Project-Problem-Description)
 
 ## **Project Part 2 Deliverables**
 * Project backlog
