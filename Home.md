@@ -17,7 +17,7 @@ Ru-Bin Won
 * [Project Problem Description](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Project-Problem-Description)
 
 ## **Project Part 2 Deliverables**
-* Project backlog
+* [Project backlog] (https://github.com/CMPUT301F20T36/CMPUT301F20T36/projects/1)
 * [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-2)
 * Project UML
 * ???
