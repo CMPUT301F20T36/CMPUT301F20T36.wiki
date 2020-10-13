@@ -17,6 +17,6 @@ rwon
 
 ## **Project Part 2 Deliverables**
 * Project backlog
-* Work Distribution
+* [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-2)
 * Project UML
 * ???
