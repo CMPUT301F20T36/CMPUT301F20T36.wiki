@@ -19,5 +19,6 @@ Ru-Bin Won
 ## **Project Part 2 Deliverables**
 * [Project backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/projects/1)
 * [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-2)
-* Project UML
-* ???
+* [Object-Oriented Analysis](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-2)
+* [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface)
+* [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences)
