@@ -3,7 +3,7 @@
   * Construct the class UML with Bailiang
 
 ### Bailiang Liu
-  * Draw the class UML using draw.io
+  * Draw the class UML using draw.io with Ang Li
 
 ### Hao Xuan
 
