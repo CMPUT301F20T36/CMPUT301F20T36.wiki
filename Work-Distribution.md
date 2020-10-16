@@ -1,5 +1,6 @@
 ## Project Part 2
 ### Ang Li
+  * Construct the class UML with Bailiang
 
 ### Bailiang Liu
   * Draw the class UML using draw.io
