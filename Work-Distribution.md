@@ -6,6 +6,7 @@
 ### Hao Xuan
 
 ### Jiatian Zhang
+  * Construct User interface using Invision studio
 
 ### Maocheng Shi
 
