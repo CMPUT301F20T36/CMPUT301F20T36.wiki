@@ -2,6 +2,7 @@
 ### Ang Li
 
 ### Bailiang Liu
+  * Draw the class UML using draw.io
 
 ### Hao Xuan
 
