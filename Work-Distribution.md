@@ -9,6 +9,8 @@
 
 ### Jiatian Zhang
   * Construct User interface using Invision studio
+  * Layout UI to the story board
+  * Collaborate with Maocheng Shi
 
 ### Maocheng Shi
   * Design User interface using Invision studio
