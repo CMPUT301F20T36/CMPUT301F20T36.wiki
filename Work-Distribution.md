@@ -6,6 +6,8 @@
   * Draw the class UML using draw.io with Ang Li
 
 ### Hao Xuan
+  * Create and update wiki page
+  * Modify the User Interface
 
 ### Jiatian Zhang
   * Construct User interface using Invision studio
