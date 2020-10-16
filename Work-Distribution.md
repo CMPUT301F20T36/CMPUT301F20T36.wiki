@@ -9,6 +9,7 @@
   * Construct User interface using Invision studio
 
 ### Maocheng Shi
+  * Design User interface using Invision studio
 
 ### Ru-Bin Won
 ## Project Part 3
