@@ -4,11 +4,11 @@
 
 * Risk Levels: 
 
-> Low:
+>   Low:
 
-> Medium:
+>   Medium:
 
-> High:
+>   High:
 
 
 
@@ -36,11 +36,11 @@ The story point of 5 does not necessarily means it needs 5 times effort than sto
 
 * Priority Levels:
 
-> Basic:
+>   Basic:
 
-> Medium:
+>   Medium:
 
-> Enhancement:
+>   Enhancement:
 
 
 
