@@ -4,11 +4,11 @@
 
 * Risk Levels: Low/Medium/High
 
--Low:
+``-Low:``
 
--Medium:
+``-Medium:``
 
--High:
+``-High:``
 
 
 
@@ -36,11 +36,13 @@ The story point of 5 does not necessarily means it needs 5 times effort than sto
 
 * Priority Levels:
 
--Basic:
+``-Basic:``
 
--Medium:
+``-Medium:``
 
--enhancement:
+``-enhancement:``
+
+
 
 
 [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/projects/1)
