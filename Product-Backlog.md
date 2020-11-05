@@ -1,14 +1,14 @@
 **Risk:**
 
-* Definition: A rating of uncertainty when implementing a user story. Risk level tells the hardness of desired implementation to reach the actual outcome.
+* Definition: A rating of uncertainty when implementing a user story. Risk level tells reflects the difficulty of reaching desired implementation to reach the actual outcome.
 
 * Risk Levels: 
 
->   Low: User Stories with lower risk would only have to deal with simple error.
+>   Low: User Stories with low risk would only have to deal with simple errors.
  
 >   Medium: User Stories with medium risk level needs to deal with moderate error.
 
->   High: User Stories with high risk will be needed to deal with complex error and should be tested more in dept. 
+>   High: User Stories with high risk will be needed to deal with complex error and should be tested more in depth. 
 
 
 
