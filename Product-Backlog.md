@@ -44,8 +44,7 @@ The story point of 5 does not necessarily means it needs 5 times effort than sto
 
 
 
+________________________________________________________________________________________________________________
 
-******************************************************
 
-
-[Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/projects/1)
+`**[Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/projects/1)**
