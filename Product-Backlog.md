@@ -14,7 +14,7 @@ The 'effort' include the consideration of amount of work needed, complexity of w
 Story point of 1 means it needs the least effort to implement the user story while story point of 10 needs more effort.
 
 * Clarification: The story point does not increase in even about.  
-The story point of 5 does not necessarily means it is 5 times effort than story point of 1. The story point is relative, it just denotes that story point of 2 is more effort than story point of 1, and story point of 3 means more effort is needed than story points of 4.
+The story point of 5 does not necessarily means it needs 5 times effort than story point of 1. The story point is relative, it just denotes that story point of 2 needs more effort than story point of 1, and story point of 3 means more effort is needed than story points of 2.
 
 
 
