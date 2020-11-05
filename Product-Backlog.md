@@ -2,13 +2,13 @@
 
 * Definition: 
 
-* Risk Levels: Low/Medium/High
+* Risk Levels: 
 
-``-Low:``
+> > Low:
 
-``-Medium:``
+> > Medium:
 
-``-High:``
+> > High:
 
 
 
@@ -36,11 +36,11 @@ The story point of 5 does not necessarily means it needs 5 times effort than sto
 
 * Priority Levels:
 
-``-Basic:``
+1. Basic:
 
-``-Medium:``
+2. Medium:
 
-``-enhancement:``
+3. Enhancement:
 
 
 
