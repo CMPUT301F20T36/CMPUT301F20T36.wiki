@@ -26,7 +26,9 @@ The 'effort' includes the consideration of amount of work needed, complexity of 
 * Total Story Point: 148 points
 
 > Basic level Tasks: 22 points
+
 > Medium level Tasks: 69 points
+
 > Enhancement level Tasks: 57 points
 
 
