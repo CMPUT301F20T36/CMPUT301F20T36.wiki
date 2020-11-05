@@ -24,3 +24,11 @@ Ru-Bin Won
 * [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences)
 
 ## **Project Part 3 Deliverables**
+* [Addressing Feedback]
+* [Code Base of Prototype]
+* [Code Documentation Test Cases]
+* [Object-Oriented Design]
+* [Product Backlog]
+* [User Interface Mockups and Storyboard Sequences]
+* [Sprint Planning and Reviews]
+* [Demonstration]
