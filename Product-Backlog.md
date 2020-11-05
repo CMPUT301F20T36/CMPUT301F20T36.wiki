@@ -23,6 +23,12 @@ The 'effort' includes the consideration of amount of work needed, complexity of 
 * Clarification: The story point of 5 means it needs about 5 times more effort than a story point of 1. When user stories with higher story points are completed, more measures of the workflow are done.
 
 
+* Total Story Point: 148 points
+
+> Basic level Tasks: 22 points
+> Medium level Tasks: 69 points
+> Enhancement level Tasks: 57 points
+
 
 
 
