@@ -39,15 +39,15 @@ The 'effort' includes the consideration of amount of work needed, complexity of 
 
 **Priority:**
 
-* Definition: 
+* Definition: The order of the user stories(tasks) to be implemented. The order is followed by Basic-> Medium-> Enhancement. 
 
 * Priority Levels:
 
->   Basic:
+>   Basic: User Stories with basic level priority should be implemented beforehand of medium and enhancement priority level tasks. 
 
->   Medium:
+>   Medium: User Stories with medium level priority is implemented after the basic tasks.
 
->   Enhancement:
+>   Enhancement: User Stories with enhancement level priority is implemented after the basic tasks and the medium tasks.
 
 
 
