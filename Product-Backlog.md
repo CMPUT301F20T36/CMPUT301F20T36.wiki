@@ -14,12 +14,15 @@
 
 **Story Points:**
 
-* Definition: The story point is an abstract measure of the effort needed for each user stories to be implemented. The 'effort' includes the consideration of amount of work needed, complexity of work, risk, and time.
+* Definition: The story point is an abstract measure of the effort needed for each user stories to be implemented. 
+The 'effort' includes the consideration of amount of work needed, complexity of work, risk, and time.
 
 * Range: The range of the story point's scalar value is from 1 to 10. Story point of 1 means it requires the least effort to implement the user story while story point of 10 needs more effort.
 
 
-* Clarification: The story point of 5 means it needs 5 times effort than story point of 1.
+* Clarification: The story point of 5 means it needs about 5 times more effort than a story point of 1. When user stories with higher story points are completed, more measures of the workflow are done.
+
+
 
 
 
