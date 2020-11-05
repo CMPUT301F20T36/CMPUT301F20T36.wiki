@@ -23,4 +23,4 @@ Ru-Bin Won
 * [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences)
 
-## **Project Part 2 Deliverables**
+## **Project Part 3 Deliverables**
