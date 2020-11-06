@@ -23,19 +23,47 @@
 ## Project Part 3
 
 ### Ang Li
-  *
+  * Created the DBHelper control class which will be able to add, edit and delete books, users, and messages to the database while notifying the change to the local container (i.e., UserList, BookList, and MessageList). Those containers also have the utility to query specified data.
+Documented code and implemented unit tests as well as intent tests.
+  * US.01.04.01
+  * US.02.01.01
+
 
 ### Bailiang Liu
-  *
+  * Implemented the scan ISBN functionality for US.06.02.01 & US.07.02.01
+  * US.01.01.01
+  * US.01.02.01
+  * US.01.03.01
+  * US.01.04.01
+  * US.01.06.01
+  * US.01.07.01
+  * US.02.01.01
+  * US.02.02.01
+  * US.03.01.01
+  * US.03.02.01
+
 
 ### Hao Xuan
-  *
+  * US.01.04.01
+  * US.01.05.01
+  * US.02.03.01
+  * US.03.01.01
+  * US.04.01.01
+  * US.04.04.01
+  * US.05.01.01
+  * US.05.02.01
+
 
 ### Jiatian Zhang
-  *
+  * Create basic structure flow of the activity classes while implementing the corresponding XML files and the functionalities of connections among each other
 ### Maocheng Shi
-  *
+  * Create basic structure flow of the activity classes while implementing the corresponding XML files and the functionalities of connections among each other
 ### Ru-Bin Won
-  *
+  * Redesigned the UML with the activities, interfaces/API and modified models.
+  * Updated descriptions and rationals in the product backlog.
+  * US.01.06.01
+  * US.01.07.01
+  * US.02.02.01
+
 
 ## Project Part 4
