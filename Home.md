@@ -27,7 +27,7 @@ Ru-Bin Won
 * [Addressing Feedback]
 * [Code Base of Prototype]
 * [Code Documentation Test Cases]
-* [Object-Oriented Design]
+* [Object-Oriented Design](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-3)
 * [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences]
 * [Sprint Planning and Reviews]
