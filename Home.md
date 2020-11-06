@@ -28,7 +28,7 @@ Ru-Bin Won
 * [Code Base of Prototype]
 * [Code Documentation Test Cases]
 * [Object-Oriented Design]
-* [Product Backlog]
+* [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences]
 * [Sprint Planning and Reviews]
 * [Demonstration]
