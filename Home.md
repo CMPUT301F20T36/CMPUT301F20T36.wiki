@@ -31,5 +31,6 @@ Ru-Bin Won
 * [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Product-Backlog)
 * [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences)
+* [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-3)
 * [Sprint Planning and Reviews]
 * [Demonstration]
