@@ -24,7 +24,7 @@ Ru-Bin Won
 * [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences)
 
 ## **Project Part 3 Deliverables**
-* [Addressing Feedback] (https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Addressing-Feedback-Part3)
+* [Addressing Feedback](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Addressing-Feedback-Part3)
 * [Code Base of Prototype]
 * [Code Documentation Test Cases]
 * [Object-Oriented Design](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-3)
