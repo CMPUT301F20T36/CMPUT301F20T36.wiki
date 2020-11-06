@@ -1,15 +1,19 @@
-Product Backlog: U=0, S=1, G=2, E=3
+Product Backlog:
 
 
-Good: The updated one is quite nice. One thing that seems to missing on the user story cards is rationale, so the reason why you’d want that feature or it’s utility. Also, in your wiki add something about what your risk and story points mean. So if something has 5 user story points, what does that correspond to in your work flow?
+> Good: The updated one is quite nice. One thing that seems to missing on the user story cards is rationale, so the reason why you’d want that feature or it’s utility. Also, in your wiki add something about what your risk and story points mean. So if something has 5 user story points, what does that correspond to in your work flow?
+
+Descriptions about risk, story point, and priority is denoted in the wifi page. Rationales in each user stories are added. 
+
+https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-3
 
 
-User Interface: U=0, S=1, G=2, E=3
+User Interface:
 
 Excellent: the visualizations are a bit lacking but in terms of outlining each screen and the user story related to it, they cover that sufficiently well. 
 
 
-Object-Oriented Analysis: U=0, S=1, G=2, E=3
+Object-Oriented Analysis: 
 
 
 Satisfactory:  They do have some level of separation of concerns, but I feel like their analysis leaves a lot lacking. For instance they have no classes corresponding to the user interface elements. There probably should be classes like login, main screen, edit widget, etc. etc. in the diagrams. There also seems to be misuse of general nomenclature for UML class diagrams. For instance none of the associations (lines between classes) are numbered so it isn’t clear how many instances of each class are associated with each other. 
