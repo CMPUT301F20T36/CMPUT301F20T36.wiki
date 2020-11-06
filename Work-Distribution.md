@@ -23,7 +23,7 @@
 ## Project Part 3
 
 ### Ang Li
-  * Created the DBHelper control class which will be able to add, edit and delete books, users, and messages to the database while notifying the change to the local container (i.e., UserList, BookList, and MessageList). Those containers also have the utility to query specified data.
+  * Created the DBHelper control class which is able to add, edit and delete books, users, and messages to the database while notifying the change to the local container (i.e., UserList, BookList, and MessageList). Those containers also have the utility to query specified data.
   * Documented code and implemented unit tests as well as intent tests.
   * US.01.04.01
   * US.02.01.01
