@@ -25,9 +25,9 @@ Ru-Bin Won
 
 ## **Project Part 3 Deliverables**
 * [Addressing Feedback](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Addressing-Feedback-Part3)
-* [Code Base of Prototype]
-* [Code Documentation ]
-* [Test Cases]
+* [Code Base of Prototype](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER)
+* [Code Documentation ](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER/Javadoc)
+* [Test Cases](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER/app/src/test)
 * [Object-Oriented Design](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-3)
 * [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Product-Backlog)
 * [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface)
