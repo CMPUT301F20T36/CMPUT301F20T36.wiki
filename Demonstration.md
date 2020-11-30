@@ -1,7 +1,7 @@
 Record an engaging demo. The final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo.
 
 
-APP DEMO STEPS
+## **APP DEMO STEPS**
 
 **1)Engagement**
 
