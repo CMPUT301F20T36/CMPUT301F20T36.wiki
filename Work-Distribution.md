@@ -68,3 +68,46 @@
 
 
 ## Project Part 4
+
+### Ang Li
+ * Implement extra functionalities for DBHelper to store image uploaded by local on the cloud
+ * US.08.01.01
+ * US.08.02.01
+ * US.08.03.01
+ * Code documentation
+ * Unit test and intent test
+
+### Bailiang Liu
+ * US.04.03.01
+ * US.05.03.01
+ * US.06.03.01
+ * US.07.01.01
+ * US.07.02.01
+ * US.09.01.01
+ * US.09.02.01
+ * Code documentation
+ * Unit test and intent test
+
+
+### Hao Xuan
+ * US.05.04.01
+ * US.09.01.01
+ * US.09.02.01
+ * Code documentation
+
+### Jiatian Zhang
+ * Improve the UI design
+ * Refactor the code (e.g., rename the View ID and Button ID to make them consistent, delete redundant Activities, etc.)
+ * Update the User Interface Mockups and Storyboard Sequence
+
+### Maocheng Shi
+ * Improve the UI design
+ * Refactor the code (e.g., rename the View ID and Button ID to make them consistent, delete redundant Activities, etc.)
+ * Update the User Interface Mockups and Storyboard Sequence
+
+### Ru-Bin Won
+ * Update the UML includes the new added functionalities (e.g., methods to upload and retrieve images, Handler class manages the book leasing process)
+ * US.07.02.01
+ * US.09.01.01
+ * US.09.02.01
+ * Code documentation
