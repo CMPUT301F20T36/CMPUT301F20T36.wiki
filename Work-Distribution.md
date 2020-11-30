@@ -57,6 +57,8 @@
 
 ### Jiatian Zhang
   * Create basic structure flow of the activity classes while implementing the corresponding XML files and the functionalities of connections among each other
+  * Updated story board and mockup base on planning
+  * Refined UI and animation of buttons
 ### Maocheng Shi
   * Create basic structure flow of the activity classes while implementing the corresponding XML files and the functionalities of connections among each other
 ### Ru-Bin Won
@@ -101,6 +103,8 @@
  * Improve the UI design
  * Refactor the code (e.g., rename the View ID and Button ID to make them consistent, delete redundant Activities, etc.)
  * Update the User Interface Mockups and Storyboard Sequence
+ * Refined the contents of xml files
+ * Modified usage of xml files, e.g. deleted unused files and buttons
 
 ### Maocheng Shi
  * Improve the UI design
