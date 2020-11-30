@@ -20,6 +20,6 @@ Record an engaging demo. The final prototype should show the usability of its us
 
 **4)Closing**
 
-**Youtube LINK to Demonstration video**
+## **Youtube LINK to Demonstration video**
 
 _https://www.youtube.com/watch?v=C73x0kU-IrM_
