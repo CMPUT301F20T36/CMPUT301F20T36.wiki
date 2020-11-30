@@ -93,6 +93,8 @@
  * US.05.04.01
  * US.09.01.01
  * US.09.02.01
+ * Improve the UI and code structure using button navigator
+ * Refine the button design
  * Code documentation
 
 ### Jiatian Zhang
