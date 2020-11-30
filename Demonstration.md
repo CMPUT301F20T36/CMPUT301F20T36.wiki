@@ -18,7 +18,7 @@ Record an engaging demo. The final prototype should show the usability of its us
 7. Borrower Return the Book to Owner
 8.Owner confirms when he receive the book
 
-4)Closing
+**4)Closing**
 
 **Youtube LINK to Demonstration video**
 
