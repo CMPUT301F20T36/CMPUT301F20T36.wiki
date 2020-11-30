@@ -25,12 +25,22 @@ Ru-Bin Won
 
 ## **Project Part 3 Deliverables**
 * [Addressing Feedback](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Addressing-Feedback-Part3)
-* [Code Base of Prototype](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER)
+* [Code Base Prototype](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER)
 * [Code Documentation ](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER/Javadoc)
 * [Test Cases](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER/app/src/test)
 * [Object-Oriented Design](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-3)
 * [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Product-Backlog)
-* [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface)
+* [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface#part3)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences)
 * [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-3)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/Sprint%20Planning)
+
+## **Project Part 4 Deliverables**
+* [Code Base Prototype](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER)
+* [Code Documentation ](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/BOOK_MASTER/Javadoc)
+* [Object-Oriented Design](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/UML-Diagram#part-4)
+* [Product Backlog](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Product-Backlog)
+* [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface#part4)
+* [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences#part4)
+* [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-4)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/Sprint%20Planning)
