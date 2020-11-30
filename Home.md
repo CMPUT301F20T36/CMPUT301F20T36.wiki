@@ -43,5 +43,5 @@ Ru-Bin Won
 * [User Interface Mockups](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/User-Interface#part4)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Storyboard-Sequences#part4)
 * [Work Distribution](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Work-Distribution#project-part-4)
-* [Sprint Planning and Reviews (https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/Sprint%20Planning)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F20T36/CMPUT301F20T36/tree/master/Sprint%20Planning)
 * [Demonstration](https://github.com/CMPUT301F20T36/CMPUT301F20T36/wiki/Demonstration)
