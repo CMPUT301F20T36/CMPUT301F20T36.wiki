@@ -61,6 +61,8 @@
   * Refined UI and animation of buttons
 ### Maocheng Shi
   * Create basic structure flow of the activity classes while implementing the corresponding XML files and the functionalities of connections among each other
+  * Add essential parts to improve UI
+  * Testing added UI functions
 ### Ru-Bin Won
   * Redesigned the UML with the activities, interfaces/API, and modified models.
   * Updated descriptions and rationals in the product backlog.
