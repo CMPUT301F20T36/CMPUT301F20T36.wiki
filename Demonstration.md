@@ -12,11 +12,11 @@ Record an engaging demo. The final prototype should show the usability of its us
 1. Owner Add Book
 2. Borrower Request Owner's Book
 3. Owner Accepts the Borrower's Borrow Request
-4.Borrower Confirms the Acceptance
-5.Owner Hand Over Book to borrower
+4. Borrower Confirms the Acceptance
+5. Owner Hand Over Book to borrower
 6. Borrower Confirm when he receive the book
 7. Borrower Return the Book to Owner
-8.Owner confirms when he receive the book
+8. Owner confirms when he receive the book
 
 **4)Closing**
 
